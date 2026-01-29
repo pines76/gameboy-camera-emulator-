@@ -1,0 +1,9 @@
+convert input.jpg \
+  -filter point -resize 160x144 \
+  -colorspace Gray \
+  -contrast-stretch 0 \
+  -ordered-dither o4x4,4 \
+  -level 10%,100% \
+  -resize 640x640\> \
+  -fill "#9BBC0F" -colorize 50% \
+  output_gameboy.png
